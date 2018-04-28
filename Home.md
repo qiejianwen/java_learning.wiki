@@ -1,2 +1,1 @@
-Welcome to the java_learning wiki!
-http://ifeve.com/maven-pom/
+maven: doc  http://ifeve.com/maven-pom/
